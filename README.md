@@ -10,7 +10,7 @@ no código-fonte; aqui, direto em `main.077cd391ace633b4.js`). A revisão desse
 arquivo no precache do service worker (`ngsw-worker.js`) foi atualizada para o
 novo md5. A segunda: o fundo da área do Graffiti, que vem num SVG de dentro do
 núcleo, é trocado por branco quando a imagem é carregada (o verde
-`rgb(150,160,130)` dos Palm em cinza e o azul `rgb(183,207,215)` do m515). E o manifesto ganhou o nome "CloudpilotEmu Branco", para não se
+`#96a082` dos Palm em cinza e o azul `#b7cfd7` do m515, como o svgo os deixa). E o manifesto ganhou o nome "CloudpilotEmu Branco", para não se
 confundir com o original instalado no mesmo aparelho.
 
 O CloudpilotEmu é software livre sob a GPL-3.0 (ver `LICENSE`); o código-fonte
