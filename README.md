@@ -4,11 +4,13 @@ Cópia da versão 2.3.0 do [CloudpilotEmu](https://github.com/cloudpilot-emu/clo
 (`cloudpilot-emu-page-2.3.0.zip`, do release oficial), publicada para rodar
 num leitor e-ink colorido, onde o verde do LCD do Palm fica ruim.
 
-Uma alteração só: a cor de fundo do LCD dos aparelhos em tons de cinza passou
+Duas alterações. A cor de fundo do LCD dos aparelhos em tons de cinza passou
 de `[135, 135, 105]` para `[255, 255, 255]` (em `web/common/helper/palette.ts`
 no código-fonte; aqui, direto em `main.077cd391ace633b4.js`). A revisão desse
 arquivo no precache do service worker (`ngsw-worker.js`) foi atualizada para o
-novo md5, e o manifesto ganhou o nome "CloudpilotEmu Branco", para não se
+novo md5. A segunda: o fundo da área do Graffiti, que vem num SVG de dentro do
+núcleo, é trocado por branco quando a imagem é carregada (o verde
+`rgb(150,160,130)` dos Palm em cinza e o azul `rgb(183,207,215)` do m515). E o manifesto ganhou o nome "CloudpilotEmu Branco", para não se
 confundir com o original instalado no mesmo aparelho.
 
 O CloudpilotEmu é software livre sob a GPL-3.0 (ver `LICENSE`); o código-fonte
