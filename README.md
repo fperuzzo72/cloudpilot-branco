@@ -15,3 +15,7 @@ confundir com o original instalado no mesmo aparelho.
 
 O CloudpilotEmu é software livre sob a GPL-3.0 (ver `LICENSE`); o código-fonte
 está no repositório original. As ROMs não fazem parte deste repositório.
+
+Cada publicação troca também a revisão (`revision.json` e a constante igual
+dentro de `main.*.js`). É a comparação entre as duas que faz o app instalado
+oferecer a atualização; sem isso a versão nova fica baixada e esperando.
